@@ -23,4 +23,11 @@ Artificial Intelligence (AI) is a branch of computer science that enables machin
 | General AI (AGI) |	Human-level intelligence across different tasks	| Not yet achieved |
 | Super AI (ASI) |	Hypothetical intelligence beyond humans |	Theoretical concept |
 
+### AI classification by technology
+
+- AI: The broader field of making intelligent machines.
+- ML: Enables computers to learn patterns from data.
+- DL: Uses multi-layer neural networks to learn complex patterns.
+- Neural Networks: Computing models inspired by interconnected neurons.
+
 
