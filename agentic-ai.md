@@ -8,6 +8,24 @@ Agentic AI is an advanced form of Artificial Intelligence that can understand a 
 - Generative AI creates content based on your instructions.
 - Agentic AI can take your instructions, decide what needs to be done, and perform the work.
 
+
+## Project folder structure
+
+```py
+agentic_customer_support/
+│
+├── data/
+│   └── orders.json
+│
+├── output/
+│   └── responses.json
+│
+├── tools.py
+├── agent.py
+├── main.py
+└── requirements.txt
+```
+
 | Step | Component	Responsibility |
 | ---------- | ---------- | ---------- |
 | 1 |	Perception	Understand user input
