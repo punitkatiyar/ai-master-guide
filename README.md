@@ -30,4 +30,28 @@ Artificial Intelligence (AI) is a branch of computer science that enables machin
 - DL: Uses multi-layer neural networks to learn complex patterns.
 - Neural Networks: Computing models inspired by interconnected neurons.
 
+## What is an AI Framework?
+
+An AI Framework is a collection of tools, libraries, functions, and predefined components that helps developers build, train, test, and deploy AI applications.
+**Instead of building everything from scratch, developers use frameworks to simplify AI development.**
+
+### Without an AI framework:
+
+- Implement mathematical operations.
+- Build neural network layers.
+- Implement training algorithms.
+- Handle model optimization.
+- Manage GPU computation.
+
+### With an AI framework:
+
+- Load a dataset.
+- Create a model.
+- Train the model.
+- Evaluate the model.
+- Save and deploy it.
+
+
+
+
 
