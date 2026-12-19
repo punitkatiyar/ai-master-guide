@@ -7,3 +7,13 @@ Agentic AI is an advanced form of Artificial Intelligence that can understand a 
 - Traditional AI answers your questions.
 - Generative AI creates content based on your instructions.
 - Agentic AI can take your instructions, decide what needs to be done, and perform the work.
+
+| Step | Component	Responsibility |
+| ---------- | ---------- | ---------- |
+| 1 |	Perception	Understand user input
+| 2 |	Planning	Decide what to do
+| 3 |	Reasoning	Select the appropriate action
+| 4	Tool calling	Use APIs, databases and files
+| 5	Execution	Perform the task
+| 6	Observation	Check the result
+| 7	Reflection	Decide whether more work is needed
